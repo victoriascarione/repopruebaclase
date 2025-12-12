@@ -1,15 +1,2 @@
-# repopruebaclase
-
-Esta es una prueba para la práctica del M6 de la diplo
-
-## subtítulo 2
-
-texto del cuerpo
-
-*texto formateado*
-
-### subtítulo 3
-
-**más texto**
-
-probando
+# repo-clase-git
+Repo para hacer práctica en vivo de la Diplomatura en Programación Aplicada a la Economía
